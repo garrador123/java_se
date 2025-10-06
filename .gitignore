@@ -1,0 +1,50 @@
+# Java class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Build directories
+/bin/
+/build/
+/out/
+
+# IDE files
+*.iml
+*.ipr
+*.iws
+.idea/
+*.project
+*.classpath
+.settings/
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Eclipse
+*.launch
+*.swp
+*.bak
+*.tmp
+*.orig
+*.rej
